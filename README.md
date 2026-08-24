@@ -240,10 +240,6 @@ Focus areas for contributors:
 5. OxygenOS API integration
 6. Testing on real OnePlus devices
 
-## License
-
-[Your License Here]
-
 ## Support
 
 For questions or issues:
